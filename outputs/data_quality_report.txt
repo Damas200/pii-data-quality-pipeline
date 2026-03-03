@@ -1,0 +1,43 @@
+DATA QUALITY REPORT
+==================================================
+Total Records: 10
+Total Columns: 10
+
+COMPLETENESS ANALYSIS
+--------------------------------------------------
+customer_id: 100.00% (0 missing) 
+first_name: 90.00% (1 missing) 
+last_name: 90.00% (1 missing) 
+email: 100.00% (0 missing) 
+phone: 100.00% (0 missing) 
+date_of_birth: 100.00% (0 missing) 
+address: 90.00% (1 missing) 
+income: 80.00% (2 missing) 
+account_status: 90.00% (1 missing) 
+created_date: 100.00% (0 missing) 
+
+DATA TYPES
+--------------------------------------------------
+customer_id: int64
+first_name: object
+last_name: object
+email: object
+phone: object
+date_of_birth: object
+address: object
+income: float64
+account_status: object
+created_date: object
+
+QUALITY ISSUES IDENTIFIED
+--------------------------------------------------
+• Mixed phone formats detected
+• Invalid date formats detected
+• Missing required fields detected
+• Case inconsistencies in names/emails
+
+SEVERITY CLASSIFICATION
+--------------------------------------------------
+High   → Invalid dates, missing required fields
+Medium → Missing income, address issues
+Low    → Formatting inconsistencies

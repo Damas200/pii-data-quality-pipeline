@@ -1,0 +1,21 @@
+VALIDATION STATUS (BEFORE CLEANING): FAIL
+------------------------------------------------------------
+   schema_context          column                           check check_number    failure_case index
+0          Column   date_of_birth  coerce_dtype('datetime64[ns]')         None    invalid_date     5
+1          Column    created_date  coerce_dtype('datetime64[ns]')         None    invalid_date     9
+2          Column      first_name                    not_nullable         None             NaN     2
+3          Column       last_name                    not_nullable         None             NaN     4
+4          Column           phone                        <lambda>            0  (555) 234-5678     2
+5          Column           phone                        <lambda>            0    555.789.0123     7
+6          Column           phone                        <lambda>            0      5557890123     8
+7          Column         address                    not_nullable         None             NaN     8
+8          Column         address             str_length(10, 200)            0           95000     1
+9          Column          income                    not_nullable         None             NaN     1
+10         Column          income                    not_nullable         None             NaN     2
+11         Column  account_status                    not_nullable         None             NaN     3
+12         Column   date_of_birth         dtype('datetime64[ns]')         None          object  None
+13         Column    created_date         dtype('datetime64[ns]')         None          object  None
+
+VALIDATION STATUS (AFTER CLEANING): PASS
+All checks passed.
+

@@ -1,0 +1,14 @@
+CLEANING LOG
+========================================
+ACTIONS TAKEN
+- Standardized names (Title case)
+- Lowercased emails
+- Normalized phone format to XXX-XXX-XXXX
+- Converted dates to datetime
+- Replaced invalid dates with default values
+- Imputed missing income with 0
+- Filled missing account_status with 'inactive'
+- Corrected malformed addresses
+
+VALIDATION AFTER CLEANING
+Dataset passed all schema checks.

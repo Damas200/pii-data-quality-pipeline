@@ -1,0 +1,21 @@
+MASKED SAMPLE COMPARISON
+========================================
+
+ORIGINAL SAMPLE
+ customer_id first_name last_name                  email        phone date_of_birth                          address  income account_status created_date
+           1       John       Doe     john.doe@gmail.com 555-123-4567    1985-03-15    123 Main St New York NY 10001 75000.0         active   2024-01-10
+           2       Jane     Smith jane.smith@company.com 555-987-6543    1990-07-22                  Unknown Address     0.0         active   2024-01-11
+           3    Unknown   Johnson  bob.johnson@email.com 555-234-5678    1988-11-08 456 Oak Ave Los Angeles CA 90001     0.0      suspended   2024-01-12
+
+
+MASKED SAMPLE
+ customer_id first_name last_name            email        phone date_of_birth      address  income account_status created_date
+           1       John       Doe   j***@gmail.com ***-***-4567    1985-03-15 ***MASKED*** 75000.0         active   2024-01-10
+           2       Jane     Smith j***@company.com ***-***-6543    1990-07-22 ***MASKED***     0.0         active   2024-01-11
+           3    Unknown   Johnson   b***@email.com ***-***-5678    1988-11-08 ***MASKED***     0.0      suspended   2024-01-12
+
+
+ANALYSIS
+PII fields masked to prevent re-identification.
+Email and phone partially masked for analytical usability.
+Address fully masked due to high re-identification risk.

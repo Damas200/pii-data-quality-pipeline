@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,address,income,account_status,created_date
+1,John,Doe,j***@gmail.com,***-***-4567,1985-03-15,***MASKED***,75000.0,active,2024-01-10
+2,Jane,Smith,j***@company.com,***-***-6543,1990-07-22,***MASKED***,0.0,active,2024-01-11
+3,Unknown,Johnson,b***@email.com,***-***-5678,1988-11-08,***MASKED***,0.0,suspended,2024-01-12
+4,Mary,Brown,m***@gmail.com,***-***-6789,1900-01-01,***MASKED***,120000.0,inactive,2024-01-13
+5,Robert,Unknown,r***@yahoo.com,***-***-7890,2005-12-25,***MASKED***,55000.0,active,2024-01-01
+6,Patricia,Davis,p***@gmail.com,***-***-8901,1900-01-01,***MASKED***,82000.0,active,2024-01-16
+7,Michael,Miller,m***@work.com,***-***-9012,1992-02-14,***MASKED***,98000.0,active,2024-01-17
+8,Sarah,Wilson,s***@gmail.com,***-***-0123,1968-06-18,***MASKED***,105000.0,inactive,2024-01-18
+9,David,Moore,d***@hotmail.com,***-***-0123,1958-09-30,***MASKED***,110000.0,active,2024-01-19
+10,Jennifer,Taylor,j***@company.net,***-***-1234,1970-03-05,***MASKED***,88000.0,active,2024-01-01

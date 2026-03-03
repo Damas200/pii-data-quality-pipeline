@@ -1,0 +1,19 @@
+PII DETECTION REPORT
+========================================
+DETECTED PII
+----------------------------------------
+High Risk: email, phone, address, date_of_birth
+Medium Risk: first_name, last_name
+
+EXPOSURE RISK
+----------------------------------------
+• Identity theft
+• Financial fraud
+• Regulatory penalties (GDPR/CCPA)
+
+MITIGATION
+----------------------------------------
+• Email partially masked
+• Phone masked except last 4 digits
+• Address fully masked
+• Recommend encryption at rest and RBAC
