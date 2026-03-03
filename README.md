@@ -12,9 +12,7 @@ The pipeline:
 - Remediates quality issues
 - Re-validates cleaned data
 - Applies masking strategies
-- Generates audit-ready reports
-
-The architecture reflects real-world data engineering practices for compliance-driven environments (GDPR/CCPA).
+- Generates reports
 
 ---
 
