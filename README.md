@@ -20,33 +20,43 @@ The pipeline:
 
 ```
 
-customers_raw.csv
-         │
-         ▼
-Data Profiling ───────────────► data_quality_report.txt
-         │
-         ▼
-PII Detection ────────────────► pii_detection_report.txt
-         │
-         ▼
-Schema Validation (Raw) ─────► validation_results.txt (FAIL)
-         │
-         ▼
-Data Cleaning ───────────────► cleaning_log.txt
-         │
-         ▼
-Schema Re-Validation ────────► validation_results.txt (PASS)
-         │
-         ▼
-PII Masking ─────────────────► masked_sample.txt
-         │
-         ▼
-customers_cleaned.csv
-customers_masked.csv
-         │
-         ▼
-pipeline_execution_report.txt
-pipeline.log
+                    customers_raw.csv
+                              │
+                              ▼
+                     Data Profiling Layer
+                              │
+                              ├──────────────► data_quality_report.txt
+                              │
+                              ▼
+                     PII Detection Layer
+                              │
+                              ├──────────────► pii_detection_report.txt
+                              │
+                              ▼
+                   Schema Validation (Raw)
+                              │
+                              ├──────────────► validation_results.txt (BEFORE)
+                              │
+                              ▼
+                        Data Cleaning
+                              │
+                              ├──────────────► cleaning_log.txt
+                              │
+                              ▼
+                   Schema Re-Validation
+                              │
+                              ├──────────────► validation_results.txt (AFTER)
+                              │
+                              ▼
+                         PII Masking
+                              │
+                              ├──────────────► masked_sample.txt
+                              │
+                              ▼
+        customers_cleaned.csv        customers_masked.csv
+                              │
+                              ▼
+                   pipeline_execution_report.txt
 
 ```
 
